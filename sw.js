@@ -1,8 +1,8 @@
 /* Network first with a 3-second timeout, then the copy on this phone.
    Updates still arrive whenever the network is quick; a slow gym
    connection or no signal opens the saved copy instead of failing. */
-const CACHE = "aisle-v3";
-const SHELL = ["./", "./index.html", "./manifest.json", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
+const CACHE = "aisle-v1798453060";
+const SHELL = ["./", "./index.html", "./app.js", "./manifest.json", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
